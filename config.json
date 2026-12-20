@@ -54,7 +54,8 @@
   "githubSync": {
     "enabled": true,
     "recommendedRepos": [
-      "fsm"
+      "fsm",
+      "ratelimiter"
     ],
     "excludedRepos": [
       ""
@@ -116,6 +117,28 @@
       },
       "description": "a statemachine that lets you create custom state",
       "htmlUrl": "https://github.com/alyachan000/fsm",
+      "homepage": null,
+      "language": "Luau",
+      "stargazersCount": 0,
+      "forksCount": 0,
+      "openIssuesCount": 0,
+      "updatedAt": "2026-12-06T01:40:44Z",
+      "isRecommended": true,
+      "topics": ["library", "dependency"],
+      "bannerImage": null,
+      "account": "main"
+    },
+    {
+      "id": "alyachan000-ratelimiter",
+      "name": "ratelimiter",
+      "fullName": "alyachan000/ratelimiter",
+      "owner": {
+        "login": "alyachan000",
+        "avatarUrl": "https://github.com/alyachan000.png",
+        "htmlUrl": "https://github.com/alyachan000"
+      },
+      "description": "",
+      "htmlUrl": "https://github.com/alyachan000/ratelimiter",
       "homepage": null,
       "language": "Luau",
       "stargazersCount": 0,
