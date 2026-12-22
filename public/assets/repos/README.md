@@ -7,8 +7,8 @@ Recommended image naming convention (any supported extension):
 - `meteor-dodge.png` -> For alyachan000/meteor-dodge
 - `mathanimations.jpg` (or `.png`) -> For alyachan000/MathAnimations
 - `project-sao.png` -> For alyachan000/Project-SAO-Temporary-Discontinued-
-- `chinese-game-project.png` -> For antigravityagent001/Chinese-game-project
-- `profile.png` -> For antigravityagent001/profile
+- `chinese-game-project.png` -> For mashachan000/Chinese-game-project
+- `profile.png` -> For mashachan000/profile
 
 Images placed here will automatically be displayed on the corresponding repository card in the portal.
 If an image is missing or empty, the card cleanly displays an authentic minimalist code header.

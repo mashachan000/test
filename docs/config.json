@@ -1,7 +1,7 @@
 {
   "site": {
     "title": "alyachan000 Portal",
-    "description": "Centralized portal syncing repositories from alyachan000 and antigravityagent001.",
+    "description": "Centralized portal syncing repositories from alyachan000 and mashachan000.",
     "copyrightName": "alyachan000",
     "footerText": "Developer Portal",
     "defaultTab": "repositories"
@@ -36,10 +36,10 @@
       },
       {
         "id": "alt",
-        "username": "antigravityagent001",
+        "username": "mashachan000",
         "label": "Alt",
         "icon": "🖥️",
-        "url": "https://github.com/antigravityagent001",
+        "url": "https://github.com/mashachan000",
         "variant": "alt"
       }
     ]
@@ -54,25 +54,11 @@
   "githubSync": {
     "enabled": true,
     "recommendedRepos": [
-      "MathAnimations",
-      "fsm"
+      "fsm",
+      "ratelimiter"
     ],
     "excludedRepos": [
-      "robotics",
-      "alyachan000.github.io",
-      "alyachan000-github-io",
-      "bacondev123.github.io",
-      "bacondev123-github-io",
-      "project isla",
-      "project-isla",
-      "antigravity-agent-toolkit",
-      "vavr robot se",
-      "vavr-robot-se",
-      "realtime-sensor-mesh",
-      "python youtube downloader project",
-      "python-youtube-downloader",
-      "crms6",
-      "lsms"
+      ""
     ]
   },
   "assetPaths": {
@@ -115,7 +101,7 @@
       "forksCount": 0,
       "openIssuesCount": 0,
       "updatedAt": "2026-11-23T14:17:28Z",
-      "isRecommended": true,
+      "isRecommended": false,
       "topics": ["python", "manim", "mathematics", "animation", "visualization"],
       "bannerImage": "./assets/repos/mathanimations.jpg",
       "account": "main"
@@ -131,6 +117,28 @@
       },
       "description": "a statemachine that lets you create custom state",
       "htmlUrl": "https://github.com/alyachan000/fsm",
+      "homepage": null,
+      "language": "Luau",
+      "stargazersCount": 0,
+      "forksCount": 0,
+      "openIssuesCount": 0,
+      "updatedAt": "2026-12-06T01:40:44Z",
+      "isRecommended": true,
+      "topics": ["library", "dependency"],
+      "bannerImage": null,
+      "account": "main"
+    },
+    {
+      "id": "alyachan000-ratelimiter",
+      "name": "ratelimiter",
+      "fullName": "alyachan000/ratelimiter",
+      "owner": {
+        "login": "alyachan000",
+        "avatarUrl": "https://github.com/alyachan000.png",
+        "htmlUrl": "https://github.com/alyachan000"
+      },
+      "description": "",
+      "htmlUrl": "https://github.com/alyachan000/ratelimiter",
       "homepage": null,
       "language": "Luau",
       "stargazersCount": 0,
@@ -209,38 +217,38 @@
       "account": "main"
     },
     {
-      "id": "antigravity-wormhole",
+      "id": "mashachan000-wormhole",
       "name": "wormhole",
-      "fullName": "antigravityagent001/wormhole",
+      "fullName": "mashachan000/wormhole",
       "owner": {
-        "login": "antigravityagent001",
-        "avatarUrl": "https://github.com/antigravityagent001.png",
-        "htmlUrl": "https://github.com/antigravityagent001"
+        "login": "mashachan000",
+        "avatarUrl": "https://github.com/mashachan000.png",
+        "htmlUrl": "https://github.com/mashachan000"
       },
-      "description": "portal",
-      "htmlUrl": "https://github.com/antigravityagent001/wormhole",
-      "homepage": null,
+      "description": "repositories wormhole link.",
+      "htmlUrl": "https://github.com/mashachan000/wormhole",
+      "homepage": "https://mashachan000.github.io/wormhole/",
       "language": "TypeScript",
       "stargazersCount": 0,
       "forksCount": 0,
       "openIssuesCount": 0,
-      "updatedAt": "2026-11-22T09:51:46Z",
+      "updatedAt": "2026-12-22T12:16:30Z",
       "isRecommended": false,
       "topics": ["portal", "typescript"],
       "bannerImage": null,
       "account": "alt"
     },
     {
-      "id": "antigravity-Chinese-game-project",
+      "id": "mashachan000-Chinese-game-project",
       "name": "Chinese-game-project",
-      "fullName": "antigravityagent001/Chinese-game-project",
+      "fullName": "mashachan000/Chinese-game-project",
       "owner": {
-        "login": "antigravityagent001",
-        "avatarUrl": "https://github.com/antigravityagent001.png",
-        "htmlUrl": "https://github.com/antigravityagent001"
+        "login": "mashachan000",
+        "avatarUrl": "https://github.com/mashachan000.png",
+        "htmlUrl": "https://github.com/mashachan000"
       },
       "description": "https://antigravityagent001.github.io/Chinese-game-project/",
-      "htmlUrl": "https://github.com/antigravityagent001/Chinese-game-project",
+      "htmlUrl": "https://github.com/mashachan000/Chinese-game-project",
       "homepage": null,
       "language": "HTML",
       "stargazersCount": 0,
@@ -253,22 +261,22 @@
       "account": "alt"
     },
     {
-      "id": "antigravity-profile",
+      "id": "mashachan000-profile",
       "name": "profile",
-      "fullName": "antigravityagent001/profile",
+      "fullName": "mashachan000/profile",
       "owner": {
-        "login": "antigravityagent001",
-        "avatarUrl": "https://github.com/antigravityagent001.png",
-        "htmlUrl": "https://github.com/antigravityagent001"
+        "login": "mashachan000",
+        "avatarUrl": "https://github.com/mashachan000.png",
+        "htmlUrl": "https://github.com/mashachan000"
       },
-      "description": "https://antigravityagent001.github.io/profile/",
-      "htmlUrl": "https://github.com/antigravityagent001/profile",
-      "homepage": null,
+      "description": "https://mashachan000.github.io/profile/",
+      "htmlUrl": "https://github.com/mashachan000/profile",
+      "homepage": "https://mashachan000.github.io/profile/",
       "language": "TypeScript",
       "stargazersCount": 0,
       "forksCount": 0,
       "openIssuesCount": 0,
-      "updatedAt": "2026-10-16T20:49:47Z",
+      "updatedAt": "2026-12-22T12:21:42Z",
       "isRecommended": false,
       "topics": ["profile", "github-config", "portfolio"],
       "bannerImage": "./assets/repos/profile.png",

@@ -12,22 +12,26 @@ import {
   getBannerCandidates,
 } from './script.js';
 
-test('config.json is valid JSON and normalizes cleanly for alyachan000', () => {
+test('config.json is valid JSON and normalizes cleanly for alyachan000 and mashachan000', () => {
   const raw = JSON.parse(fs.readFileSync(new URL('./config.json', import.meta.url), 'utf8'));
   const normalized = normalizeConfig(raw);
 
   assert.equal(normalized.site.title, 'alyachan000 Portal');
+  assert.equal(normalized.site.description, 'Centralized portal syncing repositories from alyachan000 and mashachan000.');
   assert.equal(normalized.profile.name, 'alyachan000');
   assert.equal(normalized.profile.handle, 'alyachan000');
   assert.equal(normalized.profile.accounts.length, 2);
   assert.equal(normalized.profile.accounts[0].username, 'alyachan000');
   assert.equal(normalized.profile.accounts[0].url, 'https://github.com/alyachan000');
-  assert.equal(normalized.repositories.length, 8);
+  assert.equal(normalized.profile.accounts[1].username, 'mashachan000');
+  assert.equal(normalized.profile.accounts[1].url, 'https://github.com/mashachan000');
+  assert.equal(normalized.repositories.length, 9);
   assert.equal(normalized.assetPaths.mathanimations, './assets/repos/mathanimations.jpg');
 
   const mathRepo = normalized.repositories.find((r) => r.name === 'MathAnimations');
   assert.equal(mathRepo.bannerImage, './assets/repos/mathanimations.jpg');
   assert.equal(mathRepo.htmlUrl, 'https://github.com/alyachan000/MathAnimations');
+  assert.equal(mathRepo.isRecommended, false);
 
   const fsmRepo = normalized.repositories.find((r) => r.name === 'fsm');
   assert.ok(fsmRepo);
@@ -35,8 +39,13 @@ test('config.json is valid JSON and normalizes cleanly for alyachan000', () => {
   assert.equal(fsmRepo.bannerImage, null);
   assert.notEqual(fsmRepo.description, mathRepo.description);
 
+  const altRepos = normalized.repositories.filter((r) => r.account === 'alt');
+  assert.equal(altRepos.length, 3);
+  assert.ok(altRepos.every((r) => r.owner.login === 'mashachan000' && r.htmlUrl.startsWith('https://github.com/mashachan000/')));
+
   const recommended = normalized.repositories.filter((r) => r.isRecommended).map((r) => r.name);
-  assert.deepEqual(recommended, ['MathAnimations', 'fsm']);
+  assert.deepEqual(recommended, ['fsm', 'ratelimiter']);
+  assert.deepEqual(normalized.githubSync.recommendedRepos, ['fsm', 'ratelimiter']);
 });
 
 test('excluded repositories (robotics, alyachan000.github.io, bacondev123.github.io) are filtered out', () => {
@@ -77,7 +86,7 @@ test('mergeRepositories preserves existing isRecommended=false and excludes lega
 test('applyFiltersAndSort filters by search, account, language, recommended and sorts accurately', () => {
   const repos = DEFAULT_CONFIG.repositories;
 
-  assert.deepEqual(getAvailableLanguages(repos), ['C#', 'JavaScript', 'Luau', 'Markdown', 'Python']);
+  assert.deepEqual(getAvailableLanguages(repos), ['C#', 'HTML', 'JavaScript', 'Luau', 'Python', 'TypeScript']);
 
   const recOnly = applyFiltersAndSort(repos, { onlyRecommended: true });
   assert.deepEqual(recOnly.map((r) => r.name), ['MathAnimations', 'fsm']);
