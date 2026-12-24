@@ -102,7 +102,7 @@
       "openIssuesCount": 0,
       "updatedAt": "2026-11-23T14:17:28Z",
       "isRecommended": false,
-      "topics": ["python", "manim", "mathematics", "animation", "visualization"],
+      "topics": ["mathematics", "animation", "visualization"],
       "bannerImage": "./assets/repos/mathanimations.jpg",
       "account": "main"
     },
@@ -168,7 +168,7 @@
       "openIssuesCount": 0,
       "updatedAt": "2026-11-23T14:52:08Z",
       "isRecommended": false,
-      "topics": ["robotics", "c-plus-plus"],
+      "topics": ["robotics", "club"],
       "bannerImage": null,
       "account": "main"
     },
@@ -190,7 +190,7 @@
       "openIssuesCount": 0,
       "updatedAt": "2026-11-23T14:17:27Z",
       "isRecommended": false,
-      "topics": ["game", "arcade", "javascript", "html5-canvas"],
+      "topics": [""],
       "bannerImage": "./assets/repos/meteor-dodge.png",
       "account": "main"
     },
@@ -212,7 +212,7 @@
       "openIssuesCount": 0,
       "updatedAt": "2026-11-23T14:17:27Z",
       "isRecommended": false,
-      "topics": ["game-development", "unity", "sao", "prototype"],
+      "topics": ["docs"],
       "bannerImage": "./assets/repos/project-sao.png",
       "account": "main"
     },
@@ -234,7 +234,7 @@
       "openIssuesCount": 0,
       "updatedAt": "2026-11-22T09:51:46Z",
       "isRecommended": false,
-      "topics": ["portal", "typescript"],
+      "topics": ["portal"],
       "bannerImage": null,
       "account": "alt"
     },
@@ -256,7 +256,7 @@
       "openIssuesCount": 0,
       "updatedAt": "2026-10-16T20:26:46Z",
       "isRecommended": false,
-      "topics": ["chinese", "game-project", "interactive", "learning"],
+      "topics": [""],
       "bannerImage": "./assets/repos/chinese-game-project.png",
       "account": "alt"
     },
@@ -278,7 +278,7 @@
       "openIssuesCount": 0,
       "updatedAt": "2026-10-16T20:49:47Z",
       "isRecommended": false,
-      "topics": ["profile", "github-config", "portfolio"],
+      "topics": [""],
       "bannerImage": "./assets/repos/profile.png",
       "account": "alt"
     }
